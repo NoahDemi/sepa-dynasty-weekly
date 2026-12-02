@@ -1,0 +1,32 @@
+{
+ "week": 12,
+ "items": [
+  {
+   "kind": "llm",
+   "label": "script draft",
+   "model": "claude-opus-5-5",
+   "input_tokens": 13008,
+   "output_tokens": 5779,
+   "usd": 0.1676,
+   "spent": true
+  },
+  {
+   "kind": "llm",
+   "label": "fact-check",
+   "model": "claude-opus-5-5",
+   "input_tokens": 13521,
+   "output_tokens": 994,
+   "usd": 0.074,
+   "spent": true
+  },
+  {
+   "kind": "tts",
+   "label": "elevenlabs",
+   "characters": 4118,
+   "usd": 0.4947,
+   "spent": true
+  }
+ ],
+ "spent_usd": 0.7363,
+ "total_with_estimates_usd": 0.7363
+}
