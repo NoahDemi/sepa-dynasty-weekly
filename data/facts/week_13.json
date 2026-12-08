@@ -1,0 +1,3628 @@
+{
+ "meta": {
+  "show": "SEPA Dynasty Weekly",
+  "league": "SEPA Dynasty",
+  "season": "2026",
+  "week": 13,
+  "generated_at": "2026-12-08T23:26:54+00:00",
+  "format": "10-team dynasty, superflex, half-PPR, TE premium, weekly median game",
+  "values_source": "FantasyCalc dynasty values (superflex, 10 teams, 0.5 PPR)"
+ },
+ "storylines": [
+  {
+   "type": "high_score",
+   "manager": "Djax818",
+   "points": 163.32
+  },
+  {
+   "type": "low_score",
+   "manager": "aaronyuhas",
+   "points": 86.84
+  },
+  {
+   "type": "closest_game",
+   "winner": "hogantim97",
+   "loser": "stehr",
+   "margin": 8.34
+  },
+  {
+   "type": "biggest_blowout",
+   "winner": "Djax818",
+   "loser": "aaronyuhas",
+   "margin": 76.48
+  },
+  {
+   "type": "most_points_left_on_bench",
+   "manager": "pjh5473",
+   "points_left_on_bench": 49.3,
+   "detail": {
+    "benched": "Pat Bryant",
+    "benched_position": "WR",
+    "benched_points": 27.5,
+    "started_instead": "Rico Dowdle",
+    "started_position": "RB",
+    "started_points": -0.2,
+    "points_lost": 27.7
+   }
+  },
+  {
+   "type": "lost_matchup_but_beat_median",
+   "manager": "rfrancella97",
+   "points": 123.3
+  },
+  {
+   "type": "bench_cost_the_win",
+   "manager": "pjh5473",
+   "lost_by": 44.34,
+   "points_left_on_bench": 49.3
+  },
+  {
+   "type": "bench_cost_the_win",
+   "manager": "JoshWileczek",
+   "lost_by": 26.24,
+   "points_left_on_bench": 34.0
+  },
+  {
+   "type": "upset",
+   "winner": "Cwmessi",
+   "loser": "JoshWileczek",
+   "winner_power_rank_before": 10,
+   "loser_power_rank_before": 4
+  },
+  {
+   "type": "bench_cost_the_win",
+   "manager": "stehr",
+   "lost_by": 8.34,
+   "points_left_on_bench": 38.28
+  },
+  {
+   "type": "upset",
+   "winner": "hogantim97",
+   "loser": "stehr",
+   "winner_power_rank_before": 8,
+   "loser_power_rank_before": 3
+  },
+  {
+   "type": "won_matchup_but_lost_to_median",
+   "manager": "hogantim97",
+   "points": 106.76
+  },
+  {
+   "type": "streak",
+   "manager": "Djax818",
+   "head_to_head_streak": "W11"
+  },
+  {
+   "type": "streak",
+   "manager": "rfrancella97",
+   "head_to_head_streak": "L3"
+  }
+ ],
+ "matchup_recaps": {
+  "week": 13,
+  "league_median": 112.84,
+  "games": [
+   {
+    "winner": "cbrech",
+    "winner_points": 161.78,
+    "loser": "rfrancella97",
+    "loser_points": 123.3,
+    "margin": 38.48,
+    "tie": false,
+    "top_performer": {
+     "player": "Justin Jefferson",
+     "position": "WR",
+     "points": 34.4,
+     "manager": "cbrech"
+    },
+    "biggest_bench_blunder": {
+     "manager": "rfrancella97",
+     "points_left_on_bench": 19.0,
+     "detail": {
+      "benched": "Travis Etienne Jr.",
+      "benched_position": "RB",
+      "benched_points": 12.9,
+      "started_instead": "Travis Kelce",
+      "started_position": "TE",
+      "started_points": 6.4,
+      "points_lost": 6.5
+     }
+    },
+    "loser_would_have_won_with_optimal_lineup": false,
+    "teams": [
+     {
+      "manager": "cbrech",
+      "points": 161.78,
+      "top_starter": {
+       "player": "Justin Jefferson",
+       "position": "WR",
+       "points": 34.4
+      },
+      "optimal_points": 179.38,
+      "points_left_on_bench": 17.6,
+      "worst_bench_decision": null,
+      "vs_median": "beat the median"
+     },
+     {
+      "manager": "rfrancella97",
+      "points": 123.3,
+      "top_starter": {
+       "player": "Jordan Love",
+       "position": "QB",
+       "points": 23.76
+      },
+      "optimal_points": 142.3,
+      "points_left_on_bench": 19.0,
+      "worst_bench_decision": {
+       "benched": "Travis Etienne Jr.",
+       "benched_position": "RB",
+       "benched_points": 12.9,
+       "started_instead": "Travis Kelce",
+       "started_position": "TE",
+       "started_points": 6.4,
+       "points_lost": 6.5
+      },
+      "vs_median": "beat the median"
+     }
+    ]
+   },
+   {
+    "winner": "Djax818",
+    "winner_points": 163.32,
+    "loser": "aaronyuhas",
+    "loser_points": 86.84,
+    "margin": 76.48,
+    "tie": false,
+    "top_performer": {
+     "player": "Brock Purdy",
+     "position": "QB",
+     "points": 29.32,
+     "manager": "aaronyuhas"
+    },
+    "biggest_bench_blunder": {
+     "manager": "aaronyuhas",
+     "points_left_on_bench": 23.6,
+     "detail": null
+    },
+    "loser_would_have_won_with_optimal_lineup": false,
+    "teams": [
+     {
+      "manager": "Djax818",
+      "points": 163.32,
+      "top_starter": {
+       "player": "Matthew Golden",
+       "position": "WR",
+       "points": 22.6
+      },
+      "optimal_points": 179.42,
+      "points_left_on_bench": 16.1,
+      "worst_bench_decision": {
+       "benched": "Khalil Shakir",
+       "benched_position": "WR",
+       "benched_points": 17.5,
+       "started_instead": "Chris Olave",
+       "started_position": "WR",
+       "started_points": 1.4,
+       "points_lost": 16.1
+      },
+      "vs_median": "beat the median"
+     },
+     {
+      "manager": "aaronyuhas",
+      "points": 86.84,
+      "top_starter": {
+       "player": "Brock Purdy",
+       "position": "QB",
+       "points": 29.32
+      },
+      "optimal_points": 110.44,
+      "points_left_on_bench": 23.6,
+      "worst_bench_decision": null,
+      "vs_median": "lost to the median"
+     }
+    ]
+   },
+   {
+    "winner": "kingdemi",
+    "winner_points": 131.66,
+    "loser": "pjh5473",
+    "loser_points": 87.32,
+    "margin": 44.34,
+    "tie": false,
+    "top_performer": {
+     "player": "Carnell Tate",
+     "position": "WR",
+     "points": 27.7,
+     "manager": "kingdemi"
+    },
+    "biggest_bench_blunder": {
+     "manager": "pjh5473",
+     "points_left_on_bench": 49.3,
+     "detail": {
+      "benched": "Pat Bryant",
+      "benched_position": "WR",
+      "benched_points": 27.5,
+      "started_instead": "Rico Dowdle",
+      "started_position": "RB",
+      "started_points": -0.2,
+      "points_lost": 27.7
+     }
+    },
+    "loser_would_have_won_with_optimal_lineup": true,
+    "teams": [
+     {
+      "manager": "kingdemi",
+      "points": 131.66,
+      "top_starter": {
+       "player": "Carnell Tate",
+       "position": "WR",
+       "points": 27.7
+      },
+      "optimal_points": 150.86,
+      "points_left_on_bench": 19.2,
+      "worst_bench_decision": {
+       "benched": "Shedeur Sanders",
+       "benched_position": "QB",
+       "benched_points": 21.86,
+       "started_instead": "Trevor Lawrence",
+       "started_position": "QB",
+       "started_points": 10.56,
+       "points_lost": 11.3
+      },
+      "vs_median": "beat the median"
+     },
+     {
+      "manager": "pjh5473",
+      "points": 87.32,
+      "top_starter": {
+       "player": "Kenneth Walker III",
+       "position": "RB",
+       "points": 17.5
+      },
+      "optimal_points": 136.62,
+      "points_left_on_bench": 49.3,
+      "worst_bench_decision": {
+       "benched": "Pat Bryant",
+       "benched_position": "WR",
+       "benched_points": 27.5,
+       "started_instead": "Rico Dowdle",
+       "started_position": "RB",
+       "started_points": -0.2,
+       "points_lost": 27.7
+      },
+      "vs_median": "lost to the median"
+     }
+    ]
+   },
+   {
+    "winner": "Cwmessi",
+    "winner_points": 118.92,
+    "loser": "JoshWileczek",
+    "loser_points": 92.68,
+    "margin": 26.24,
+    "tie": false,
+    "top_performer": {
+     "player": "Rome Odunze",
+     "position": "WR",
+     "points": 27.4,
+     "manager": "Cwmessi"
+    },
+    "biggest_bench_blunder": {
+     "manager": "JoshWileczek",
+     "points_left_on_bench": 34.0,
+     "detail": {
+      "benched": "Bryce Young",
+      "benched_position": "QB",
+      "benched_points": 20.2,
+      "started_instead": "Joe Milton",
+      "started_position": "QB",
+      "started_points": 9.8,
+      "points_lost": 10.4
+     }
+    },
+    "loser_would_have_won_with_optimal_lineup": true,
+    "teams": [
+     {
+      "manager": "Cwmessi",
+      "points": 118.92,
+      "top_starter": {
+       "player": "Rome Odunze",
+       "position": "WR",
+       "points": 27.4
+      },
+      "optimal_points": 128.82,
+      "points_left_on_bench": 9.9,
+      "worst_bench_decision": {
+       "benched": "Zavion Thomas",
+       "benched_position": "WR",
+       "benched_points": 10.9,
+       "started_instead": "Josh Cameron",
+       "started_position": "WR",
+       "started_points": 2.5,
+       "points_lost": 8.4
+      },
+      "vs_median": "beat the median"
+     },
+     {
+      "manager": "JoshWileczek",
+      "points": 92.68,
+      "top_starter": {
+       "player": "Kirk Cousins",
+       "position": "QB",
+       "points": 21.68
+      },
+      "optimal_points": 126.68,
+      "points_left_on_bench": 34.0,
+      "worst_bench_decision": {
+       "benched": "Bryce Young",
+       "benched_position": "QB",
+       "benched_points": 20.2,
+       "started_instead": "Joe Milton",
+       "started_position": "QB",
+       "started_points": 9.8,
+       "points_lost": 10.4
+      },
+      "vs_median": "lost to the median"
+     }
+    ]
+   },
+   {
+    "winner": "hogantim97",
+    "winner_points": 106.76,
+    "loser": "stehr",
+    "loser_points": 98.42,
+    "margin": 8.34,
+    "tie": false,
+    "top_performer": {
+     "player": "Saquon Barkley",
+     "position": "RB",
+     "points": 23.3,
+     "manager": "stehr"
+    },
+    "biggest_bench_blunder": {
+     "manager": "stehr",
+     "points_left_on_bench": 38.28,
+     "detail": {
+      "benched": "Tommy DeVito",
+      "benched_position": "QB",
+      "benched_points": 21.7,
+      "started_instead": "Jayden Daniels",
+      "started_position": "QB",
+      "started_points": 0.4,
+      "points_lost": 21.3
+     }
+    },
+    "loser_would_have_won_with_optimal_lineup": true,
+    "teams": [
+     {
+      "manager": "hogantim97",
+      "points": 106.76,
+      "top_starter": {
+       "player": "Bo Nix",
+       "position": "QB",
+       "points": 22.42
+      },
+      "optimal_points": 134.86,
+      "points_left_on_bench": 28.1,
+      "worst_bench_decision": {
+       "benched": "Keenan Allen",
+       "benched_position": "WR",
+       "benched_points": 19.4,
+       "started_instead": "Chris Rodriguez Jr.",
+       "started_position": "RB",
+       "started_points": 2.7,
+       "points_lost": 16.7
+      },
+      "vs_median": "lost to the median"
+     },
+     {
+      "manager": "stehr",
+      "points": 98.42,
+      "top_starter": {
+       "player": "Saquon Barkley",
+       "position": "RB",
+       "points": 23.3
+      },
+      "optimal_points": 136.7,
+      "points_left_on_bench": 38.28,
+      "worst_bench_decision": {
+       "benched": "Tommy DeVito",
+       "benched_position": "QB",
+       "benched_points": 21.7,
+       "started_instead": "Jayden Daniels",
+       "started_position": "QB",
+       "started_points": 0.4,
+       "points_lost": 21.3
+      },
+      "vs_median": "lost to the median"
+     }
+    ]
+   }
+  ]
+ },
+ "standings": [
+  {
+   "manager": "Djax818",
+   "wins": 23,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 1925.86,
+   "points_against": 1472.36,
+   "record": "23-3",
+   "h2h_record": "12-1",
+   "median_record": "11-2",
+   "avg_points": 148.14,
+   "last3_avg_points": 154.74,
+   "h2h_streak": "W11",
+   "rank": 1
+  },
+  {
+   "manager": "cbrech",
+   "wins": 18,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1946.84,
+   "points_against": 1649.86,
+   "record": "18-8",
+   "h2h_record": "8-5",
+   "median_record": "10-3",
+   "avg_points": 149.76,
+   "last3_avg_points": 165.69,
+   "h2h_streak": "W2",
+   "rank": 2
+  },
+  {
+   "manager": "JoshWileczek",
+   "wins": 15,
+   "losses": 11,
+   "ties": 0,
+   "points_for": 1804.62,
+   "points_against": 1582.12,
+   "record": "15-11",
+   "h2h_record": "7-6",
+   "median_record": "8-5",
+   "avg_points": 138.82,
+   "last3_avg_points": 132.35,
+   "h2h_streak": "L1",
+   "rank": 3
+  },
+  {
+   "manager": "stehr",
+   "wins": 15,
+   "losses": 11,
+   "ties": 0,
+   "points_for": 1749.38,
+   "points_against": 1461.78,
+   "record": "15-11",
+   "h2h_record": "8-5",
+   "median_record": "7-6",
+   "avg_points": 134.57,
+   "last3_avg_points": 120.69,
+   "h2h_streak": "L1",
+   "rank": 4
+  },
+  {
+   "manager": "kingdemi",
+   "wins": 15,
+   "losses": 11,
+   "ties": 0,
+   "points_for": 1645.08,
+   "points_against": 1720.7,
+   "record": "15-11",
+   "h2h_record": "7-6",
+   "median_record": "8-5",
+   "avg_points": 126.54,
+   "last3_avg_points": 135.69,
+   "h2h_streak": "W1",
+   "rank": 5
+  },
+  {
+   "manager": "pjh5473",
+   "wins": 14,
+   "losses": 12,
+   "ties": 0,
+   "points_for": 1786.12,
+   "points_against": 1644.72,
+   "record": "14-12",
+   "h2h_record": "6-7",
+   "median_record": "8-5",
+   "avg_points": 137.39,
+   "last3_avg_points": 120.16,
+   "h2h_streak": "L2",
+   "rank": 6
+  },
+  {
+   "manager": "rfrancella97",
+   "wins": 10,
+   "losses": 16,
+   "ties": 0,
+   "points_for": 1468.64,
+   "points_against": 1724.02,
+   "record": "10-16",
+   "h2h_record": "6-7",
+   "median_record": "4-9",
+   "avg_points": 112.97,
+   "last3_avg_points": 110.53,
+   "h2h_streak": "L3",
+   "rank": 7
+  },
+  {
+   "manager": "hogantim97",
+   "wins": 9,
+   "losses": 17,
+   "ties": 0,
+   "points_for": 1489.8,
+   "points_against": 1760.82,
+   "record": "9-17",
+   "h2h_record": "6-7",
+   "median_record": "3-10",
+   "avg_points": 114.6,
+   "last3_avg_points": 100.32,
+   "h2h_streak": "W1",
+   "rank": 8
+  },
+  {
+   "manager": "aaronyuhas",
+   "wins": 8,
+   "losses": 18,
+   "ties": 0,
+   "points_for": 1531.28,
+   "points_against": 1626.3,
+   "record": "8-18",
+   "h2h_record": "4-9",
+   "median_record": "4-9",
+   "avg_points": 117.79,
+   "last3_avg_points": 104.08,
+   "h2h_streak": "L1",
+   "rank": 9
+  },
+  {
+   "manager": "Cwmessi",
+   "wins": 3,
+   "losses": 23,
+   "ties": 0,
+   "points_for": 1143.78,
+   "points_against": 1848.72,
+   "record": "3-23",
+   "h2h_record": "1-12",
+   "median_record": "2-11",
+   "avg_points": 87.98,
+   "last3_avg_points": 94.73,
+   "h2h_streak": "W1",
+   "rank": 10
+  }
+ ],
+ "playoff_picture": {
+  "playoff_spots": 6,
+  "bye_seeds": 2,
+  "weeks_remaining": 1,
+  "games_remaining_per_team": 2,
+  "playoffs_start_week": 15,
+  "note": "Each week has two results: head-to-head and versus the league median.",
+  "teams": [
+   {
+    "seed": 1,
+    "manager": "Djax818",
+    "record": "23-3",
+    "max_possible_wins": 25,
+    "status": "clinched playoff spot",
+    "clinched_bye": true,
+    "wins_behind_last_playoff_spot": 0
+   },
+   {
+    "seed": 2,
+    "manager": "cbrech",
+    "record": "18-8",
+    "max_possible_wins": 20,
+    "status": "clinched playoff spot",
+    "clinched_bye": true,
+    "wins_behind_last_playoff_spot": 0
+   },
+   {
+    "seed": 3,
+    "manager": "JoshWileczek",
+    "record": "15-11",
+    "max_possible_wins": 17,
+    "status": "clinched playoff spot",
+    "clinched_bye": false,
+    "wins_behind_last_playoff_spot": 0
+   },
+   {
+    "seed": 4,
+    "manager": "stehr",
+    "record": "15-11",
+    "max_possible_wins": 17,
+    "status": "clinched playoff spot",
+    "clinched_bye": false,
+    "wins_behind_last_playoff_spot": 0
+   },
+   {
+    "seed": 5,
+    "manager": "kingdemi",
+    "record": "15-11",
+    "max_possible_wins": 17,
+    "status": "clinched playoff spot",
+    "clinched_bye": false,
+    "wins_behind_last_playoff_spot": 0
+   },
+   {
+    "seed": 6,
+    "manager": "pjh5473",
+    "record": "14-12",
+    "max_possible_wins": 16,
+    "status": "clinched playoff spot",
+    "clinched_bye": false,
+    "wins_behind_last_playoff_spot": 0
+   },
+   {
+    "seed": 7,
+    "manager": "rfrancella97",
+    "record": "10-16",
+    "max_possible_wins": 12,
+    "status": "eliminated",
+    "clinched_bye": false,
+    "wins_behind_last_playoff_spot": 4
+   },
+   {
+    "seed": 8,
+    "manager": "hogantim97",
+    "record": "9-17",
+    "max_possible_wins": 11,
+    "status": "eliminated",
+    "clinched_bye": false,
+    "wins_behind_last_playoff_spot": 5
+   },
+   {
+    "seed": 9,
+    "manager": "aaronyuhas",
+    "record": "8-18",
+    "max_possible_wins": 10,
+    "status": "eliminated",
+    "clinched_bye": false,
+    "wins_behind_last_playoff_spot": 6
+   },
+   {
+    "seed": 10,
+    "manager": "Cwmessi",
+    "record": "3-23",
+    "max_possible_wins": 5,
+    "status": "eliminated",
+    "clinched_bye": false,
+    "wins_behind_last_playoff_spot": 11
+   }
+  ]
+ },
+ "power_rankings": [
+  {
+   "rank": 1,
+   "manager": "Djax818",
+   "power_score": 99.1,
+   "previous_rank": 1,
+   "movement": 0,
+   "record": "23-3",
+   "standings_rank": 1,
+   "points_for": 1925.86,
+   "points_for_rank": 2,
+   "roster_dynasty_value": 92383,
+   "dynasty_value_rank": 1,
+   "top_assets": [
+    "Bijan Robinson (9656)",
+    "Caleb Williams (7413)",
+    "Drake Maye (6169)"
+   ],
+   "first_round_picks_owned": 2
+  },
+  {
+   "rank": 2,
+   "manager": "cbrech",
+   "power_score": 80.1,
+   "previous_rank": 2,
+   "movement": 0,
+   "record": "18-8",
+   "standings_rank": 2,
+   "points_for": 1946.84,
+   "points_for_rank": 1,
+   "roster_dynasty_value": 82203,
+   "dynasty_value_rank": 3,
+   "top_assets": [
+    "Jahmyr Gibbs (10856)",
+    "Josh Allen (9807)",
+    "Puka Nacua (6027)"
+   ],
+   "first_round_picks_owned": 2
+  },
+  {
+   "rank": 3,
+   "manager": "stehr",
+   "power_score": 72.0,
+   "previous_rank": 3,
+   "movement": 0,
+   "record": "15-11",
+   "standings_rank": 4,
+   "points_for": 1749.38,
+   "points_for_rank": 5,
+   "roster_dynasty_value": 88952,
+   "dynasty_value_rank": 2,
+   "top_assets": [
+    "Amon-Ra St. Brown (6923)",
+    "Trey McBride (6355)",
+    "Malik Nabers (6306)"
+   ],
+   "first_round_picks_owned": 2
+  },
+  {
+   "rank": 4,
+   "manager": "JoshWileczek",
+   "power_score": 64.2,
+   "previous_rank": 4,
+   "movement": 0,
+   "record": "15-11",
+   "standings_rank": 3,
+   "points_for": 1804.62,
+   "points_for_rank": 3,
+   "roster_dynasty_value": 78449,
+   "dynasty_value_rank": 6,
+   "top_assets": [
+    "Jaxon Smith-Njigba (10014)",
+    "CeeDee Lamb (6818)",
+    "Fernando Mendoza (4635)"
+   ],
+   "first_round_picks_owned": 2
+  },
+  {
+   "rank": 5,
+   "manager": "pjh5473",
+   "power_score": 58.5,
+   "previous_rank": 5,
+   "movement": 0,
+   "record": "14-12",
+   "standings_rank": 6,
+   "points_for": 1786.12,
+   "points_for_rank": 4,
+   "roster_dynasty_value": 75518,
+   "dynasty_value_rank": 8,
+   "top_assets": [
+    "Kenneth Walker III (5918)",
+    "Patrick Mahomes (5575)",
+    "James Cook III (5280)"
+   ],
+   "first_round_picks_owned": 3
+  },
+  {
+   "rank": 6,
+   "manager": "kingdemi",
+   "power_score": 58.4,
+   "previous_rank": 6,
+   "movement": 0,
+   "record": "15-11",
+   "standings_rank": 5,
+   "points_for": 1645.08,
+   "points_for_rank": 6,
+   "roster_dynasty_value": 79669,
+   "dynasty_value_rank": 4,
+   "top_assets": [
+    "Trevor Lawrence (5515)",
+    "Carnell Tate (4718)",
+    "Jonah Coleman (4120)"
+   ],
+   "first_round_picks_owned": 4
+  },
+  {
+   "rank": 7,
+   "manager": "aaronyuhas",
+   "power_score": 38.4,
+   "previous_rank": 7,
+   "movement": 0,
+   "record": "8-18",
+   "standings_rank": 9,
+   "points_for": 1531.28,
+   "points_for_rank": 7,
+   "roster_dynasty_value": 78568,
+   "dynasty_value_rank": 5,
+   "top_assets": [
+    "Brock Purdy (6701)",
+    "C.J. Stroud (4851)",
+    "Jonathan Taylor (4229)"
+   ],
+   "first_round_picks_owned": 3
+  },
+  {
+   "rank": 8,
+   "manager": "hogantim97",
+   "power_score": 37.6,
+   "previous_rank": 8,
+   "movement": 0,
+   "record": "9-17",
+   "standings_rank": 8,
+   "points_for": 1489.8,
+   "points_for_rank": 8,
+   "roster_dynasty_value": 77570,
+   "dynasty_value_rank": 7,
+   "top_assets": [
+    "Joe Burrow (7780)",
+    "Brock Bowers (7349)",
+    "Jeremiyah Love (5017)"
+   ],
+   "first_round_picks_owned": 3
+  },
+  {
+   "rank": 9,
+   "manager": "rfrancella97",
+   "power_score": 28.2,
+   "previous_rank": 9,
+   "movement": 0,
+   "record": "10-16",
+   "standings_rank": 7,
+   "points_for": 1468.64,
+   "points_for_rank": 9,
+   "roster_dynasty_value": 66804,
+   "dynasty_value_rank": 10,
+   "top_assets": [
+    "Ja'Marr Chase (9028)",
+    "Jordan Love (4833)",
+    "George Pickens (4231)"
+   ],
+   "first_round_picks_owned": 3
+  },
+  {
+   "rank": 10,
+   "manager": "Cwmessi",
+   "power_score": 3.3,
+   "previous_rank": 10,
+   "movement": 0,
+   "record": "3-23",
+   "standings_rank": 10,
+   "points_for": 1143.78,
+   "points_for_rank": 10,
+   "roster_dynasty_value": 70213,
+   "dynasty_value_rank": 9,
+   "top_assets": [
+    "Tyler Warren (3245)",
+    "Rome Odunze (3243)",
+    "Breece Hall (3014)"
+   ],
+   "first_round_picks_owned": 6
+  }
+ ],
+ "transactions": {
+  "grading_note": "Trade grades use TODAY's dynasty values, in hindsight: net = value received minus value given.",
+  "trades_this_week": [],
+  "recent_trades_this_season": [
+   {
+    "season": "2026",
+    "week": 11,
+    "date": "2026-11-23",
+    "sides": [
+     {
+      "manager": "kingdemi",
+      "received": [
+       {
+        "asset": "2027 3rd-round pick, projected early (originally Cwmessi's)",
+        "type": "pick",
+        "value": 1341
+       },
+       {
+        "asset": "2027 2nd-round pick, projected late (originally cbrech's)",
+        "type": "pick",
+        "value": 1572
+       }
+      ],
+      "gave": [
+       {
+        "asset": "Tony Pollard",
+        "type": "player",
+        "position": "RB",
+        "value": 2123
+       }
+      ],
+      "faab_received": 0,
+      "value_received": 2913,
+      "value_given": 2123,
+      "net_value": 790,
+      "grade": "A-"
+     },
+     {
+      "manager": "cbrech",
+      "received": [
+       {
+        "asset": "Tony Pollard",
+        "type": "player",
+        "position": "RB",
+        "value": 2123
+       }
+      ],
+      "gave": [
+       {
+        "asset": "2027 3rd-round pick, projected early (originally Cwmessi's)",
+        "type": "pick",
+        "value": 1341
+       },
+       {
+        "asset": "2027 2nd-round pick, projected late (originally cbrech's)",
+        "type": "pick",
+        "value": 1572
+       }
+      ],
+      "faab_received": 0,
+      "value_received": 2123,
+      "value_given": 2913,
+      "net_value": -790,
+      "grade": "C+"
+     }
+    ]
+   },
+   {
+    "season": "2026",
+    "week": 11,
+    "date": "2026-11-19",
+    "sides": [
+     {
+      "manager": "aaronyuhas",
+      "received": [
+       {
+        "asset": "Kaelon Black",
+        "type": "player",
+        "position": "RB",
+        "value": 1485
+       },
+       {
+        "asset": "Alec Pierce",
+        "type": "player",
+        "position": "WR",
+        "value": 1568
+       }
+      ],
+      "gave": [
+       {
+        "asset": "Davante Adams",
+        "type": "player",
+        "position": "WR",
+        "value": 1828
+       }
+      ],
+      "faab_received": 0,
+      "value_received": 3053,
+      "value_given": 1828,
+      "net_value": 1225,
+      "grade": "A-"
+     },
+     {
+      "manager": "cbrech",
+      "received": [
+       {
+        "asset": "Davante Adams",
+        "type": "player",
+        "position": "WR",
+        "value": 1828
+       }
+      ],
+      "gave": [
+       {
+        "asset": "Kaelon Black",
+        "type": "player",
+        "position": "RB",
+        "value": 1485
+       },
+       {
+        "asset": "Alec Pierce",
+        "type": "player",
+        "position": "WR",
+        "value": 1568
+       }
+      ],
+      "faab_received": 0,
+      "value_received": 1828,
+      "value_given": 3053,
+      "net_value": -1225,
+      "grade": "C+"
+     }
+    ]
+   },
+   {
+    "season": "2026",
+    "week": 11,
+    "date": "2026-11-19",
+    "sides": [
+     {
+      "manager": "stehr",
+      "received": [
+       {
+        "asset": "George Kittle",
+        "type": "player",
+        "position": "TE",
+        "value": 2775
+       }
+      ],
+      "gave": [
+       {
+        "asset": "Mason Taylor",
+        "type": "player",
+        "position": "TE",
+        "value": 818
+       },
+       {
+        "asset": "TreVeyon Henderson",
+        "type": "player",
+        "position": "RB",
+        "value": 1821
+       }
+      ],
+      "faab_received": 0,
+      "value_received": 2775,
+      "value_given": 2639,
+      "net_value": 136,
+      "grade": "B"
+     },
+     {
+      "manager": "aaronyuhas",
+      "received": [
+       {
+        "asset": "Mason Taylor",
+        "type": "player",
+        "position": "TE",
+        "value": 818
+       },
+       {
+        "asset": "TreVeyon Henderson",
+        "type": "player",
+        "position": "RB",
+        "value": 1821
+       }
+      ],
+      "gave": [
+       {
+        "asset": "George Kittle",
+        "type": "player",
+        "position": "TE",
+        "value": 2775
+       }
+      ],
+      "faab_received": 0,
+      "value_received": 2639,
+      "value_given": 2775,
+      "net_value": -136,
+      "grade": "B"
+     }
+    ]
+   }
+  ],
+  "waiver_and_free_agent_pickups": [
+   {
+    "manager": "aaronyuhas",
+    "added": "Devin Singletary",
+    "position": "RB",
+    "nfl_team": "NYG",
+    "type": "waiver claim",
+    "faab_bid": 1,
+    "dynasty_value": 823,
+    "dropped": [
+     "Jordan Watkins"
+    ],
+    "points_this_week": 10.2,
+    "started_this_week": false,
+    "still_on_roster": true
+   },
+   {
+    "manager": "Djax818",
+    "added": "Kedon Slovis",
+    "position": "QB",
+    "nfl_team": "ARI",
+    "type": "free agent add",
+    "faab_bid": 0,
+    "dynasty_value": 1037,
+    "dropped": null,
+    "points_this_week": 21.36,
+    "started_this_week": true,
+    "still_on_roster": true
+   },
+   {
+    "manager": "stehr",
+    "added": "Emanuel Wilson",
+    "position": "RB",
+    "nfl_team": "SEA",
+    "type": "free agent add",
+    "faab_bid": 0,
+    "dynasty_value": 828,
+    "dropped": [
+     "Zonovan Knight"
+    ],
+    "points_this_week": 10.7,
+    "started_this_week": false,
+    "still_on_roster": true
+   }
+  ]
+ },
+ "players_to_watch": {
+  "note": "Rostered players only. Rookie = first NFL season. Breakout = 15+ points this week from a player who averaged under 10 before. New starter = in a starting lineup this week after at most one start in this league earlier this season. started_this_week=false means the points were on a bench.",
+  "rookie_standouts": [
+   {
+    "player": "Carnell Tate",
+    "position": "WR",
+    "nfl_team": "TEN",
+    "manager": "kingdemi",
+    "started_this_week": true,
+    "points_this_week": 27.7,
+    "prior_avg_points_when_playing": 10.13,
+    "prior_games_with_points": 9,
+    "prior_starts_in_this_league": 5,
+    "is_rookie": true,
+    "dynasty_value": 4718,
+    "value_change_30d": 1266,
+    "rookie_class": 2026,
+    "drafted_by": "kingdemi",
+    "league_draft_pick": "1.03"
+   },
+   {
+    "player": "KC Concepcion Jr.",
+    "position": "WR",
+    "nfl_team": "CLE",
+    "manager": "Cwmessi",
+    "started_this_week": true,
+    "points_this_week": 15.9,
+    "prior_avg_points_when_playing": 8.08,
+    "prior_games_with_points": 11,
+    "prior_starts_in_this_league": 9,
+    "is_rookie": true,
+    "dynasty_value": 2764,
+    "value_change_30d": 383,
+    "rookie_class": 2026,
+    "drafted_by": "stehr",
+    "league_draft_pick": "1.09"
+   },
+   {
+    "player": "Jonah Coleman",
+    "position": "RB",
+    "nfl_team": "DEN",
+    "manager": "kingdemi",
+    "started_this_week": true,
+    "points_this_week": 15.8,
+    "prior_avg_points_when_playing": 16.75,
+    "prior_games_with_points": 6,
+    "prior_starts_in_this_league": 4,
+    "is_rookie": true,
+    "dynasty_value": 4120,
+    "value_change_30d": 1428,
+    "rookie_class": 2026,
+    "drafted_by": "kingdemi",
+    "league_draft_pick": "1.08"
+   },
+   {
+    "player": "Eli Raridon",
+    "position": "TE",
+    "nfl_team": "NE",
+    "manager": "Cwmessi",
+    "started_this_week": true,
+    "points_this_week": 14.1,
+    "prior_avg_points_when_playing": 6.2,
+    "prior_games_with_points": 10,
+    "prior_starts_in_this_league": 1,
+    "is_rookie": true,
+    "dynasty_value": 1487,
+    "value_change_30d": 118
+   },
+   {
+    "player": "Zavion Thomas",
+    "position": "WR",
+    "nfl_team": "CHI",
+    "manager": "Cwmessi",
+    "started_this_week": false,
+    "points_this_week": 10.9,
+    "prior_avg_points_when_playing": 3.27,
+    "prior_games_with_points": 6,
+    "prior_starts_in_this_league": 0,
+    "is_rookie": true,
+    "dynasty_value": 736,
+    "value_change_30d": 396
+   }
+  ],
+  "breakout_games": [
+   {
+    "player": "Kedon Slovis",
+    "position": "QB",
+    "nfl_team": "ARI",
+    "manager": "Djax818",
+    "started_this_week": true,
+    "points_this_week": 21.36,
+    "prior_avg_points_when_playing": null,
+    "prior_games_with_points": 0,
+    "prior_starts_in_this_league": 0,
+    "is_rookie": false,
+    "dynasty_value": 1037,
+    "value_change_30d": 1071,
+    "points_above_prior_avg": 21.36
+   },
+   {
+    "player": "Pat Bryant",
+    "position": "WR",
+    "nfl_team": "DEN",
+    "manager": "pjh5473",
+    "started_this_week": false,
+    "points_this_week": 27.5,
+    "prior_avg_points_when_playing": 7.41,
+    "prior_games_with_points": 7,
+    "prior_starts_in_this_league": 1,
+    "is_rookie": false,
+    "dynasty_value": 1413,
+    "value_change_30d": 181,
+    "points_above_prior_avg": 20.09
+   },
+   {
+    "player": "Rome Odunze",
+    "position": "WR",
+    "nfl_team": "CHI",
+    "manager": "Cwmessi",
+    "started_this_week": true,
+    "points_this_week": 27.4,
+    "prior_avg_points_when_playing": 9.36,
+    "prior_games_with_points": 11,
+    "prior_starts_in_this_league": 10,
+    "is_rookie": false,
+    "dynasty_value": 3243,
+    "value_change_30d": 950,
+    "points_above_prior_avg": 18.04
+   },
+   {
+    "player": "Zach Charbonnet",
+    "position": "RB",
+    "nfl_team": "SEA",
+    "manager": "cbrech",
+    "started_this_week": true,
+    "points_this_week": 25.5,
+    "prior_avg_points_when_playing": 7.85,
+    "prior_games_with_points": 4,
+    "prior_starts_in_this_league": 1,
+    "is_rookie": false,
+    "dynasty_value": 2443,
+    "value_change_30d": 743,
+    "points_above_prior_avg": 17.65
+   },
+   {
+    "player": "Saquon Barkley",
+    "position": "RB",
+    "nfl_team": "PHI",
+    "manager": "stehr",
+    "started_this_week": true,
+    "points_this_week": 23.3,
+    "prior_avg_points_when_playing": 7.71,
+    "prior_games_with_points": 9,
+    "prior_starts_in_this_league": 8,
+    "is_rookie": false,
+    "dynasty_value": 2515,
+    "value_change_30d": -125,
+    "points_above_prior_avg": 15.59
+   }
+  ],
+  "new_starters": [
+   {
+    "player": "Zach Charbonnet",
+    "position": "RB",
+    "nfl_team": "SEA",
+    "manager": "cbrech",
+    "started_this_week": true,
+    "points_this_week": 25.5,
+    "prior_avg_points_when_playing": 7.85,
+    "prior_games_with_points": 4,
+    "prior_starts_in_this_league": 1,
+    "is_rookie": false,
+    "dynasty_value": 2443,
+    "value_change_30d": 743
+   },
+   {
+    "player": "Kedon Slovis",
+    "position": "QB",
+    "nfl_team": "ARI",
+    "manager": "Djax818",
+    "started_this_week": true,
+    "points_this_week": 21.36,
+    "prior_avg_points_when_playing": null,
+    "prior_games_with_points": 0,
+    "prior_starts_in_this_league": 0,
+    "is_rookie": false,
+    "dynasty_value": 1037,
+    "value_change_30d": 1071
+   },
+   {
+    "player": "Eli Raridon",
+    "position": "TE",
+    "nfl_team": "NE",
+    "manager": "Cwmessi",
+    "started_this_week": true,
+    "points_this_week": 14.1,
+    "prior_avg_points_when_playing": 6.2,
+    "prior_games_with_points": 10,
+    "prior_starts_in_this_league": 1,
+    "is_rookie": true,
+    "dynasty_value": 1487,
+    "value_change_30d": 118
+   },
+   {
+    "player": "Spencer Rattler",
+    "position": "QB",
+    "nfl_team": "NO",
+    "manager": "Cwmessi",
+    "started_this_week": true,
+    "points_this_week": 13.06,
+    "prior_avg_points_when_playing": null,
+    "prior_games_with_points": 0,
+    "prior_starts_in_this_league": 0,
+    "is_rookie": false,
+    "dynasty_value": 1040,
+    "value_change_30d": 1074
+   },
+   {
+    "player": "Blake Corum",
+    "position": "RB",
+    "nfl_team": "LAR",
+    "manager": "Djax818",
+    "started_this_week": true,
+    "points_this_week": 12.0,
+    "prior_avg_points_when_playing": 12.41,
+    "prior_games_with_points": 11,
+    "prior_starts_in_this_league": 1,
+    "is_rookie": false,
+    "dynasty_value": 3017,
+    "value_change_30d": 1120
+   }
+  ]
+ },
+ "rookie_watch": {
+  "note": "Rookies selected in this league's rookie drafts. Value changes are 30-day FantasyCalc trends.",
+  "classes": {
+   "2026": {
+    "biggest_risers_30d": [
+     {
+      "player": "Jonah Coleman",
+      "position": "RB",
+      "nfl_team": "DEN",
+      "age": 23,
+      "dynasty_value": 4120,
+      "position_rank": "RB10",
+      "value_change_30d": 1428,
+      "current_manager": "kingdemi",
+      "league_draft_pick": "1.08",
+      "drafted_by": "kingdemi",
+      "points_this_week": 15.8,
+      "season_points": 116.3
+     },
+     {
+      "player": "Carnell Tate",
+      "position": "WR",
+      "nfl_team": "TEN",
+      "age": 21,
+      "dynasty_value": 4718,
+      "position_rank": "WR9",
+      "value_change_30d": 1266,
+      "current_manager": "kingdemi",
+      "league_draft_pick": "1.03",
+      "drafted_by": "kingdemi",
+      "points_this_week": 27.7,
+      "season_points": 118.9
+     },
+     {
+      "player": "Fernando Mendoza",
+      "position": "QB",
+      "nfl_team": "LV",
+      "age": 23,
+      "dynasty_value": 4635,
+      "position_rank": "QB12",
+      "value_change_30d": 1035,
+      "current_manager": "JoshWileczek",
+      "league_draft_pick": "1.04",
+      "drafted_by": "JoshWileczek",
+      "points_this_week": 0.0,
+      "season_points": 50.98
+     }
+    ],
+    "biggest_fallers_30d": [
+     {
+      "player": "Carson Beck",
+      "position": "QB",
+      "nfl_team": "ARI",
+      "age": 24,
+      "dynasty_value": 1215,
+      "position_rank": "QB36",
+      "value_change_30d": -277,
+      "current_manager": "hogantim97",
+      "league_draft_pick": "4.01",
+      "drafted_by": "hogantim97",
+      "points_this_week": 0.0,
+      "season_points": 0.42
+     },
+     {
+      "player": "Jadarian Price",
+      "position": "RB",
+      "nfl_team": "SEA",
+      "age": 23,
+      "dynasty_value": 2291,
+      "position_rank": "RB26",
+      "value_change_30d": -271,
+      "current_manager": "Cwmessi",
+      "league_draft_pick": "1.02",
+      "drafted_by": "Cwmessi",
+      "points_this_week": 0.0,
+      "season_points": 41.3
+     },
+     {
+      "player": "Skyler Bell",
+      "position": "WR",
+      "nfl_team": "BUF",
+      "age": 24,
+      "dynasty_value": 233,
+      "position_rank": "WR116",
+      "value_change_30d": -169,
+      "current_manager": "pjh5473",
+      "league_draft_pick": "3.03",
+      "drafted_by": "pjh5473",
+      "points_this_week": 0.0,
+      "season_points": 0.0
+     }
+    ],
+    "most_valuable": [
+     {
+      "player": "Jeremiyah Love",
+      "position": "RB",
+      "nfl_team": "ARI",
+      "age": 21,
+      "dynasty_value": 5017,
+      "position_rank": "RB6",
+      "value_change_30d": 164,
+      "current_manager": "hogantim97",
+      "league_draft_pick": "1.01",
+      "drafted_by": "hogantim97",
+      "points_this_week": 0.0,
+      "season_points": 47.9
+     },
+     {
+      "player": "Carnell Tate",
+      "position": "WR",
+      "nfl_team": "TEN",
+      "age": 21,
+      "dynasty_value": 4718,
+      "position_rank": "WR9",
+      "value_change_30d": 1266,
+      "current_manager": "kingdemi",
+      "league_draft_pick": "1.03",
+      "drafted_by": "kingdemi",
+      "points_this_week": 27.7,
+      "season_points": 118.9
+     },
+     {
+      "player": "Fernando Mendoza",
+      "position": "QB",
+      "nfl_team": "LV",
+      "age": 23,
+      "dynasty_value": 4635,
+      "position_rank": "QB12",
+      "value_change_30d": 1035,
+      "current_manager": "JoshWileczek",
+      "league_draft_pick": "1.04",
+      "drafted_by": "JoshWileczek",
+      "points_this_week": 0.0,
+      "season_points": 50.98
+     }
+    ],
+    "best_week": [
+     {
+      "player": "Carnell Tate",
+      "position": "WR",
+      "nfl_team": "TEN",
+      "age": 21,
+      "dynasty_value": 4718,
+      "position_rank": "WR9",
+      "value_change_30d": 1266,
+      "current_manager": "kingdemi",
+      "league_draft_pick": "1.03",
+      "drafted_by": "kingdemi",
+      "points_this_week": 27.7,
+      "season_points": 118.9
+     },
+     {
+      "player": "KC Concepcion Jr.",
+      "position": "WR",
+      "nfl_team": "CLE",
+      "age": 22,
+      "dynasty_value": 2764,
+      "position_rank": "WR25",
+      "value_change_30d": 383,
+      "current_manager": "Cwmessi",
+      "league_draft_pick": "1.09",
+      "drafted_by": "stehr",
+      "points_this_week": 15.9,
+      "season_points": 104.8
+     }
+    ]
+   },
+   "2025": {
+    "biggest_risers_30d": [
+     {
+      "player": "Cam Ward",
+      "position": "QB",
+      "nfl_team": "TEN",
+      "age": 24,
+      "dynasty_value": 3745,
+      "position_rank": "QB15",
+      "value_change_30d": 1247,
+      "current_manager": "kingdemi",
+      "league_draft_pick": "2.01",
+      "drafted_by": "kingdemi",
+      "points_this_week": 26.1,
+      "season_points": 192.4
+     },
+     {
+      "player": "Omarion Hampton",
+      "position": "RB",
+      "nfl_team": "LAC",
+      "age": 23,
+      "dynasty_value": 3513,
+      "position_rank": "RB14",
+      "value_change_30d": 724,
+      "current_manager": "hogantim97",
+      "league_draft_pick": "1.02",
+      "drafted_by": "stehr",
+      "points_this_week": 4.9,
+      "season_points": 113.3
+     },
+     {
+      "player": "Jack Bech",
+      "position": "WR",
+      "nfl_team": "LV",
+      "age": 24,
+      "dynasty_value": 883,
+      "position_rank": "WR83",
+      "value_change_30d": 435,
+      "current_manager": "kingdemi",
+      "league_draft_pick": "3.01",
+      "drafted_by": "kingdemi",
+      "points_this_week": 0.0,
+      "season_points": 36.3
+     }
+    ],
+    "biggest_fallers_30d": [
+     {
+      "player": "Tyler Shough",
+      "position": "QB",
+      "nfl_team": "NO",
+      "age": 27,
+      "dynasty_value": 2579,
+      "position_rank": "QB21",
+      "value_change_30d": -1060,
+      "current_manager": "cbrech",
+      "league_draft_pick": "3.06",
+      "drafted_by": "cbrech",
+      "points_this_week": 0.0,
+      "season_points": 183.12
+     },
+     {
+      "player": "Luther Burden III",
+      "position": "WR",
+      "nfl_team": "CHI",
+      "age": 23,
+      "dynasty_value": 3877,
+      "position_rank": "WR18",
+      "value_change_30d": -365,
+      "current_manager": "pjh5473",
+      "league_draft_pick": "2.08",
+      "drafted_by": "pjh5473",
+      "points_this_week": 6.0,
+      "season_points": 126.1
+     },
+     {
+      "player": "Travis Hunter",
+      "position": "DB",
+      "nfl_team": "JAX",
+      "age": 23,
+      "dynasty_value": 990,
+      "position_rank": "DB79",
+      "value_change_30d": -348,
+      "current_manager": "JoshWileczek",
+      "league_draft_pick": "1.05",
+      "drafted_by": "JoshWileczek",
+      "points_this_week": 0.0,
+      "season_points": 25.2
+     }
+    ],
+    "most_valuable": [
+     {
+      "player": "Ashton Jeanty",
+      "position": "RB",
+      "nfl_team": "LV",
+      "age": 23,
+      "dynasty_value": 4785,
+      "position_rank": "RB7",
+      "value_change_30d": 184,
+      "current_manager": "pjh5473",
+      "league_draft_pick": "1.01",
+      "drafted_by": "kingdemi",
+      "points_this_week": 0.0,
+      "season_points": 164.4
+     },
+     {
+      "player": "Matthew Golden",
+      "position": "WR",
+      "nfl_team": "GB",
+      "age": 23,
+      "dynasty_value": 4674,
+      "position_rank": "WR10",
+      "value_change_30d": 348,
+      "current_manager": "Djax818",
+      "league_draft_pick": "2.03",
+      "drafted_by": "Djax818",
+      "points_this_week": 22.6,
+      "season_points": 173.9
+     },
+     {
+      "player": "Tetairoa McMillan",
+      "position": "WR",
+      "nfl_team": "CAR",
+      "age": 23,
+      "dynasty_value": 4216,
+      "position_rank": "WR14",
+      "value_change_30d": -133,
+      "current_manager": "Djax818",
+      "league_draft_pick": "1.03",
+      "drafted_by": "Djax818",
+      "points_this_week": 19.9,
+      "season_points": 153.2
+     }
+    ],
+    "best_week": [
+     {
+      "player": "Cam Ward",
+      "position": "QB",
+      "nfl_team": "TEN",
+      "age": 24,
+      "dynasty_value": 3745,
+      "position_rank": "QB15",
+      "value_change_30d": 1247,
+      "current_manager": "kingdemi",
+      "league_draft_pick": "2.01",
+      "drafted_by": "kingdemi",
+      "points_this_week": 26.1,
+      "season_points": 192.4
+     },
+     {
+      "player": "Matthew Golden",
+      "position": "WR",
+      "nfl_team": "GB",
+      "age": 23,
+      "dynasty_value": 4674,
+      "position_rank": "WR10",
+      "value_change_30d": 348,
+      "current_manager": "Djax818",
+      "league_draft_pick": "2.03",
+      "drafted_by": "Djax818",
+      "points_this_week": 22.6,
+      "season_points": 173.9
+     }
+    ]
+   }
+  }
+ },
+ "dynasty_market": {
+  "note": "30-day value movement for players on league rosters (FantasyCalc, superflex).",
+  "biggest_risers": [
+   {
+    "player": "Jonah Coleman",
+    "position": "RB",
+    "nfl_team": "DEN",
+    "age": 23,
+    "dynasty_value": 4120,
+    "position_rank": "RB10",
+    "value_change_30d": 1428,
+    "current_manager": "kingdemi"
+   },
+   {
+    "player": "Carnell Tate",
+    "position": "WR",
+    "nfl_team": "TEN",
+    "age": 21,
+    "dynasty_value": 4718,
+    "position_rank": "WR9",
+    "value_change_30d": 1266,
+    "current_manager": "kingdemi"
+   },
+   {
+    "player": "Cam Ward",
+    "position": "QB",
+    "nfl_team": "TEN",
+    "age": 24,
+    "dynasty_value": 3745,
+    "position_rank": "QB15",
+    "value_change_30d": 1247,
+    "current_manager": "kingdemi"
+   },
+   {
+    "player": "Blake Corum",
+    "position": "RB",
+    "nfl_team": "LAR",
+    "age": 26,
+    "dynasty_value": 3017,
+    "position_rank": "RB17",
+    "value_change_30d": 1120,
+    "current_manager": "Djax818"
+   },
+   {
+    "player": "Bucky Irving",
+    "position": "RB",
+    "nfl_team": "TB",
+    "age": 24,
+    "dynasty_value": 5209,
+    "position_rank": "RB5",
+    "value_change_30d": 1100,
+    "current_manager": "Djax818"
+   }
+  ],
+  "biggest_fallers": [
+   {
+    "player": "Puka Nacua",
+    "position": "WR",
+    "nfl_team": "LAR",
+    "age": 25,
+    "dynasty_value": 6027,
+    "position_rank": "WR6",
+    "value_change_30d": -1790,
+    "current_manager": "cbrech"
+   },
+   {
+    "player": "Drake Maye",
+    "position": "QB",
+    "nfl_team": "NE",
+    "age": 24,
+    "dynasty_value": 6169,
+    "position_rank": "QB5",
+    "value_change_30d": -1701,
+    "current_manager": "Djax818"
+   },
+   {
+    "player": "Kyren Williams",
+    "position": "RB",
+    "nfl_team": "LAR",
+    "age": 26,
+    "dynasty_value": 2540,
+    "position_rank": "RB20",
+    "value_change_30d": -1491,
+    "current_manager": "JoshWileczek"
+   },
+   {
+    "player": "Tyler Shough",
+    "position": "QB",
+    "nfl_team": "NO",
+    "age": 27,
+    "dynasty_value": 2579,
+    "position_rank": "QB21",
+    "value_change_30d": -1060,
+    "current_manager": "cbrech"
+   },
+   {
+    "player": "Jonathan Taylor",
+    "position": "RB",
+    "nfl_team": "IND",
+    "age": 27,
+    "dynasty_value": 4229,
+    "position_rank": "RB9",
+    "value_change_30d": -1008,
+    "current_manager": "aaronyuhas"
+   }
+  ],
+  "sell_high_candidates": [
+   {
+    "player": "Blake Corum",
+    "position": "RB",
+    "nfl_team": "LAR",
+    "age": 26,
+    "dynasty_value": 3017,
+    "position_rank": "RB17",
+    "value_change_30d": 1120,
+    "current_manager": "Djax818"
+   },
+   {
+    "player": "Chuba Hubbard",
+    "position": "RB",
+    "nfl_team": "CAR",
+    "age": 27,
+    "dynasty_value": 3867,
+    "position_rank": "RB11",
+    "value_change_30d": 796,
+    "current_manager": "cbrech"
+   },
+   {
+    "player": "Joe Burrow",
+    "position": "QB",
+    "nfl_team": "CIN",
+    "age": 30,
+    "dynasty_value": 7780,
+    "position_rank": "QB2",
+    "value_change_30d": 705,
+    "current_manager": "hogantim97"
+   }
+  ],
+  "buy_low_candidates": [
+   {
+    "player": "Puka Nacua",
+    "position": "WR",
+    "nfl_team": "LAR",
+    "age": 25,
+    "dynasty_value": 6027,
+    "position_rank": "WR6",
+    "value_change_30d": -1790,
+    "current_manager": "cbrech"
+   },
+   {
+    "player": "Drake Maye",
+    "position": "QB",
+    "nfl_team": "NE",
+    "age": 24,
+    "dynasty_value": 6169,
+    "position_rank": "QB5",
+    "value_change_30d": -1701,
+    "current_manager": "Djax818"
+   },
+   {
+    "player": "Luther Burden III",
+    "position": "WR",
+    "nfl_team": "CHI",
+    "age": 23,
+    "dynasty_value": 3877,
+    "position_rank": "WR18",
+    "value_change_30d": -365,
+    "current_manager": "pjh5473"
+   }
+  ],
+  "candidate_rules": "Sell-high: rising value on an aging player (RB 26+, others 28+) worth 2,000+. Buy-low: falling value on a player 25 or younger who is still worth 2,500+."
+ },
+ "next_week": {
+  "week": 14,
+  "is_playoffs": false,
+  "marquee_matchup": {
+   "teams": [
+    {
+     "manager": "Djax818",
+     "record": "23-3",
+     "seed": 1,
+     "power_rank": 1,
+     "avg_points": 148.14,
+     "last3_avg_points": 154.74,
+     "form_projection": 151.44
+    },
+    {
+     "manager": "JoshWileczek",
+     "record": "15-11",
+     "seed": 3,
+     "power_rank": 4,
+     "avg_points": 138.82,
+     "last3_avg_points": 132.35,
+     "form_projection": 135.58
+    }
+   ],
+   "form_favorite": "Djax818",
+   "form_projection_edge": 15.86,
+   "combined_power_rank": 5
+  },
+  "other_matchups": [
+   {
+    "teams": [
+     {
+      "manager": "cbrech",
+      "record": "18-8",
+      "seed": 2,
+      "power_rank": 2,
+      "avg_points": 149.76,
+      "last3_avg_points": 165.69,
+      "form_projection": 157.72
+     },
+     {
+      "manager": "pjh5473",
+      "record": "14-12",
+      "seed": 6,
+      "power_rank": 5,
+      "avg_points": 137.39,
+      "last3_avg_points": 120.16,
+      "form_projection": 128.77
+     }
+    ],
+    "form_favorite": "cbrech",
+    "form_projection_edge": 28.95,
+    "combined_power_rank": 7
+   },
+   {
+    "teams": [
+     {
+      "manager": "kingdemi",
+      "record": "15-11",
+      "seed": 5,
+      "power_rank": 6,
+      "avg_points": 126.54,
+      "last3_avg_points": 135.69,
+      "form_projection": 131.12
+     },
+     {
+      "manager": "aaronyuhas",
+      "record": "8-18",
+      "seed": 9,
+      "power_rank": 7,
+      "avg_points": 117.79,
+      "last3_avg_points": 104.08,
+      "form_projection": 110.94
+     }
+    ],
+    "form_favorite": "kingdemi",
+    "form_projection_edge": 20.18,
+    "combined_power_rank": 13
+   },
+   {
+    "teams": [
+     {
+      "manager": "stehr",
+      "record": "15-11",
+      "seed": 4,
+      "power_rank": 3,
+      "avg_points": 134.57,
+      "last3_avg_points": 120.69,
+      "form_projection": 127.63
+     },
+     {
+      "manager": "Cwmessi",
+      "record": "3-23",
+      "seed": 10,
+      "power_rank": 10,
+      "avg_points": 87.98,
+      "last3_avg_points": 94.73,
+      "form_projection": 91.36
+     }
+    ],
+    "form_favorite": "stehr",
+    "form_projection_edge": 36.27,
+    "combined_power_rank": 13
+   },
+   {
+    "teams": [
+     {
+      "manager": "hogantim97",
+      "record": "9-17",
+      "seed": 8,
+      "power_rank": 8,
+      "avg_points": 114.6,
+      "last3_avg_points": 100.32,
+      "form_projection": 107.46
+     },
+     {
+      "manager": "rfrancella97",
+      "record": "10-16",
+      "seed": 7,
+      "power_rank": 9,
+      "avg_points": 112.97,
+      "last3_avg_points": 110.53,
+      "form_projection": 111.75
+     }
+    ],
+    "form_favorite": "rfrancella97",
+    "form_projection_edge": 4.29,
+    "combined_power_rank": 17
+   }
+  ],
+  "note": "form_projection = average of season scoring average and last-3-weeks average. It is a simple form guide, not a real projection."
+ },
+ "seasonal": {
+  "playoff_bracket": {
+   "final": false,
+   "playoffs_start_week": 15,
+   "seeds": [
+    {
+     "seed": 1,
+     "manager": "Djax818",
+     "record": "23-3"
+    },
+    {
+     "seed": 2,
+     "manager": "cbrech",
+     "record": "18-8"
+    },
+    {
+     "seed": 3,
+     "manager": "JoshWileczek",
+     "record": "15-11"
+    },
+    {
+     "seed": 4,
+     "manager": "stehr",
+     "record": "15-11"
+    },
+    {
+     "seed": 5,
+     "manager": "kingdemi",
+     "record": "15-11"
+    },
+    {
+     "seed": 6,
+     "manager": "pjh5473",
+     "record": "14-12"
+    }
+   ]
+  }
+ },
+ "trade_ledger": [
+  {
+   "season": "2024",
+   "week": 8,
+   "date": "2024-10-23",
+   "sides": [
+    {
+     "manager": "aaronyuhas",
+     "received": [
+      {
+       "asset": "Courtland Sutton",
+       "type": "player",
+       "position": "WR",
+       "value": 835
+      },
+      {
+       "asset": "Justin Herbert",
+       "type": "player",
+       "position": "QB",
+       "value": 3274
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Russell Wilson",
+       "type": "player",
+       "position": "QB",
+       "value": 0
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 4109,
+     "value_given": 0,
+     "net_value": 4109,
+     "grade": "A+"
+    },
+    {
+     "manager": "cbrech",
+     "received": [
+      {
+       "asset": "Russell Wilson",
+       "type": "player",
+       "position": "QB",
+       "value": 0
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Courtland Sutton",
+       "type": "player",
+       "position": "WR",
+       "value": 835
+      },
+      {
+       "asset": "Justin Herbert",
+       "type": "player",
+       "position": "QB",
+       "value": 3274
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 0,
+     "value_given": 4109,
+     "net_value": -4109,
+     "grade": "F"
+    }
+   ]
+  },
+  {
+   "season": "2024",
+   "week": 11,
+   "date": "2024-11-19",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "Brandon Aiyuk",
+       "type": "player",
+       "position": "WR",
+       "value": 1182
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Cooper Kupp",
+       "type": "player",
+       "position": "WR",
+       "value": 791
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 1182,
+     "value_given": 791,
+     "net_value": 391,
+     "grade": "B"
+    },
+    {
+     "manager": "rfrancella97",
+     "received": [
+      {
+       "asset": "Cooper Kupp",
+       "type": "player",
+       "position": "WR",
+       "value": 791
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Brandon Aiyuk",
+       "type": "player",
+       "position": "WR",
+       "value": 1182
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 791,
+     "value_given": 1182,
+     "net_value": -391,
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "season": "2024",
+   "week": 11,
+   "date": "2024-11-14",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "Braelon Allen",
+       "type": "player",
+       "position": "RB",
+       "value": 1853
+      },
+      {
+       "asset": "Cooper Kupp",
+       "type": "player",
+       "position": "WR",
+       "value": 791
+      },
+      {
+       "asset": "2025 1st-round pick (originally rfrancella97's), which became TreVeyon Henderson",
+       "type": "pick_used",
+       "became": "TreVeyon Henderson",
+       "value": 1821
+      },
+      {
+       "asset": "2026 1st-round pick (originally rfrancella97's), which became KC Concepcion Jr.",
+       "type": "pick_used",
+       "became": "KC Concepcion Jr.",
+       "value": 2764
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Ja'Marr Chase",
+       "type": "player",
+       "position": "WR",
+       "value": 9028
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 7229,
+     "value_given": 9028,
+     "net_value": -1799,
+     "grade": "C"
+    },
+    {
+     "manager": "rfrancella97",
+     "received": [
+      {
+       "asset": "Ja'Marr Chase",
+       "type": "player",
+       "position": "WR",
+       "value": 9028
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Braelon Allen",
+       "type": "player",
+       "position": "RB",
+       "value": 1853
+      },
+      {
+       "asset": "Cooper Kupp",
+       "type": "player",
+       "position": "WR",
+       "value": 791
+      },
+      {
+       "asset": "2025 1st-round pick (originally rfrancella97's), which became TreVeyon Henderson",
+       "type": "pick_used",
+       "became": "TreVeyon Henderson",
+       "value": 1821
+      },
+      {
+       "asset": "2026 1st-round pick (originally rfrancella97's), which became KC Concepcion Jr.",
+       "type": "pick_used",
+       "became": "KC Concepcion Jr.",
+       "value": 2764
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 9028,
+     "value_given": 7229,
+     "net_value": 1799,
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "season": "2025",
+   "week": 1,
+   "date": "2025-09-05",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "Tank Bigsby",
+       "type": "player",
+       "position": "RB",
+       "value": 971
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Javonte Williams",
+       "type": "player",
+       "position": "RB",
+       "value": 3645
+      },
+      {
+       "asset": "2026 2nd-round pick (originally stehr's), which became Ty Simpson",
+       "type": "pick_used",
+       "became": "Ty Simpson",
+       "value": 1890
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 971,
+     "value_given": 5535,
+     "net_value": -4564,
+     "grade": "F"
+    },
+    {
+     "manager": "kingdemi",
+     "received": [
+      {
+       "asset": "Javonte Williams",
+       "type": "player",
+       "position": "RB",
+       "value": 3645
+      },
+      {
+       "asset": "2026 2nd-round pick (originally stehr's), which became Ty Simpson",
+       "type": "pick_used",
+       "became": "Ty Simpson",
+       "value": 1890
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Tank Bigsby",
+       "type": "player",
+       "position": "RB",
+       "value": 971
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 5535,
+     "value_given": 971,
+     "net_value": 4564,
+     "grade": "A+"
+    }
+   ]
+  },
+  {
+   "season": "2025",
+   "week": 4,
+   "date": "2025-09-27",
+   "sides": [
+    {
+     "manager": "hogantim97",
+     "received": [
+      {
+       "asset": "Rashee Rice",
+       "type": "player",
+       "position": "WR",
+       "value": 2316
+      },
+      {
+       "asset": "Quinshon Judkins",
+       "type": "player",
+       "position": "RB",
+       "value": 2740
+      },
+      {
+       "asset": "2026 1st-round pick (originally cbrech's), which became Jordyn Tyson",
+       "type": "pick_used",
+       "became": "Jordyn Tyson",
+       "value": 3043
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Alvin Kamara",
+       "type": "player",
+       "position": "RB",
+       "value": 526
+      },
+      {
+       "asset": "Justin Jefferson",
+       "type": "player",
+       "position": "WR",
+       "value": 5985
+      },
+      {
+       "asset": "Isaiah Likely",
+       "type": "player",
+       "position": "TE",
+       "value": 3354
+      },
+      {
+       "asset": "2026 2nd-round pick (originally hogantim97's), which became Kenyon Sadiq",
+       "type": "pick_used",
+       "became": "Kenyon Sadiq",
+       "value": 1903
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 8099,
+     "value_given": 11768,
+     "net_value": -3669,
+     "grade": "D"
+    },
+    {
+     "manager": "cbrech",
+     "received": [
+      {
+       "asset": "Alvin Kamara",
+       "type": "player",
+       "position": "RB",
+       "value": 526
+      },
+      {
+       "asset": "Justin Jefferson",
+       "type": "player",
+       "position": "WR",
+       "value": 5985
+      },
+      {
+       "asset": "Isaiah Likely",
+       "type": "player",
+       "position": "TE",
+       "value": 3354
+      },
+      {
+       "asset": "2026 2nd-round pick (originally hogantim97's), which became Kenyon Sadiq",
+       "type": "pick_used",
+       "became": "Kenyon Sadiq",
+       "value": 1903
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Rashee Rice",
+       "type": "player",
+       "position": "WR",
+       "value": 2316
+      },
+      {
+       "asset": "Quinshon Judkins",
+       "type": "player",
+       "position": "RB",
+       "value": 2740
+      },
+      {
+       "asset": "2026 1st-round pick (originally cbrech's), which became Jordyn Tyson",
+       "type": "pick_used",
+       "became": "Jordyn Tyson",
+       "value": 3043
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 11768,
+     "value_given": 8099,
+     "net_value": 3669,
+     "grade": "A+"
+    }
+   ]
+  },
+  {
+   "season": "2025",
+   "week": 4,
+   "date": "2025-09-25",
+   "sides": [
+    {
+     "manager": "kingdemi",
+     "received": [
+      {
+       "asset": "Jaylen Warren",
+       "type": "player",
+       "position": "RB",
+       "value": 2254
+      },
+      {
+       "asset": "2026 1st-round pick (originally Djax818's), which became Nicholas Singleton",
+       "type": "pick_used",
+       "became": "Nicholas Singleton",
+       "value": 869
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Christian McCaffrey",
+       "type": "player",
+       "position": "RB",
+       "value": 4531
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 3123,
+     "value_given": 4531,
+     "net_value": -1408,
+     "grade": "C+"
+    },
+    {
+     "manager": "Djax818",
+     "received": [
+      {
+       "asset": "Christian McCaffrey",
+       "type": "player",
+       "position": "RB",
+       "value": 4531
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Jaylen Warren",
+       "type": "player",
+       "position": "RB",
+       "value": 2254
+      },
+      {
+       "asset": "2026 1st-round pick (originally Djax818's), which became Nicholas Singleton",
+       "type": "pick_used",
+       "became": "Nicholas Singleton",
+       "value": 869
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 4531,
+     "value_given": 3123,
+     "net_value": 1408,
+     "grade": "A-"
+    }
+   ]
+  },
+  {
+   "season": "2025",
+   "week": 5,
+   "date": "2025-10-01",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "Jaxson Dart",
+       "type": "player",
+       "position": "QB",
+       "value": 3681
+      },
+      {
+       "asset": "2026 2nd-round pick (originally rfrancella97's), which became Zachariah Branch",
+       "type": "pick_used",
+       "became": "Zachariah Branch",
+       "value": 659
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Travis Etienne Jr.",
+       "type": "player",
+       "position": "RB",
+       "value": 1989
+      },
+      {
+       "asset": "2026 3rd-round pick (originally stehr's), which became Max Klare",
+       "type": "pick_used",
+       "became": "Max Klare",
+       "value": 656
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 4340,
+     "value_given": 2645,
+     "net_value": 1695,
+     "grade": "A"
+    },
+    {
+     "manager": "rfrancella97",
+     "received": [
+      {
+       "asset": "Travis Etienne Jr.",
+       "type": "player",
+       "position": "RB",
+       "value": 1989
+      },
+      {
+       "asset": "2026 3rd-round pick (originally stehr's), which became Max Klare",
+       "type": "pick_used",
+       "became": "Max Klare",
+       "value": 656
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Jaxson Dart",
+       "type": "player",
+       "position": "QB",
+       "value": 3681
+      },
+      {
+       "asset": "2026 2nd-round pick (originally rfrancella97's), which became Zachariah Branch",
+       "type": "pick_used",
+       "became": "Zachariah Branch",
+       "value": 659
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 2645,
+     "value_given": 4340,
+     "net_value": -1695,
+     "grade": "C"
+    }
+   ]
+  },
+  {
+   "season": "2025",
+   "week": 7,
+   "date": "2025-10-20",
+   "sides": [
+    {
+     "manager": "kingdemi",
+     "received": [
+      {
+       "asset": "A.J. Brown",
+       "type": "player",
+       "position": "WR",
+       "value": 1875
+      },
+      {
+       "asset": "2026 1st-round pick (originally pjh5473's), which became Jonah Coleman",
+       "type": "pick_used",
+       "became": "Jonah Coleman",
+       "value": 4120
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Ashton Jeanty",
+       "type": "player",
+       "position": "RB",
+       "value": 4785
+      },
+      {
+       "asset": "2026 3rd-round pick (originally kingdemi's), which became Skyler Bell",
+       "type": "pick_used",
+       "became": "Skyler Bell",
+       "value": 233
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 5995,
+     "value_given": 5018,
+     "net_value": 977,
+     "grade": "A-"
+    },
+    {
+     "manager": "pjh5473",
+     "received": [
+      {
+       "asset": "Ashton Jeanty",
+       "type": "player",
+       "position": "RB",
+       "value": 4785
+      },
+      {
+       "asset": "2026 3rd-round pick (originally kingdemi's), which became Skyler Bell",
+       "type": "pick_used",
+       "became": "Skyler Bell",
+       "value": 233
+      }
+     ],
+     "gave": [
+      {
+       "asset": "A.J. Brown",
+       "type": "player",
+       "position": "WR",
+       "value": 1875
+      },
+      {
+       "asset": "2026 1st-round pick (originally pjh5473's), which became Jonah Coleman",
+       "type": "pick_used",
+       "became": "Jonah Coleman",
+       "value": 4120
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 5018,
+     "value_given": 5995,
+     "net_value": -977,
+     "grade": "C+"
+    }
+   ]
+  },
+  {
+   "season": "2025",
+   "week": 8,
+   "date": "2025-10-28",
+   "sides": [
+    {
+     "manager": "kingdemi",
+     "received": [
+      {
+       "asset": "Christian Watson",
+       "type": "player",
+       "position": "WR",
+       "value": 4018
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Travis Kelce",
+       "type": "player",
+       "position": "TE",
+       "value": 1563
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 4018,
+     "value_given": 1563,
+     "net_value": 2455,
+     "grade": "A"
+    },
+    {
+     "manager": "rfrancella97",
+     "received": [
+      {
+       "asset": "Travis Kelce",
+       "type": "player",
+       "position": "TE",
+       "value": 1563
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Christian Watson",
+       "type": "player",
+       "position": "WR",
+       "value": 4018
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 1563,
+     "value_given": 4018,
+     "net_value": -2455,
+     "grade": "C"
+    }
+   ]
+  },
+  {
+   "season": "2025",
+   "week": 8,
+   "date": "2025-10-23",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "2026 3rd-round pick (originally JoshWileczek's), which became Emmett Johnson",
+       "type": "pick_used",
+       "became": "Emmett Johnson",
+       "value": 2375
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Dalton Schultz",
+       "type": "player",
+       "position": "TE",
+       "value": 923
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 2375,
+     "value_given": 923,
+     "net_value": 1452,
+     "grade": "A-"
+    },
+    {
+     "manager": "JoshWileczek",
+     "received": [
+      {
+       "asset": "Dalton Schultz",
+       "type": "player",
+       "position": "TE",
+       "value": 923
+      }
+     ],
+     "gave": [
+      {
+       "asset": "2026 3rd-round pick (originally JoshWileczek's), which became Emmett Johnson",
+       "type": "pick_used",
+       "became": "Emmett Johnson",
+       "value": 2375
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 923,
+     "value_given": 2375,
+     "net_value": -1452,
+     "grade": "C+"
+    }
+   ]
+  },
+  {
+   "season": "2025",
+   "week": 8,
+   "date": "2025-10-22",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "2026 3rd-round pick (originally stehr's), which became Max Klare",
+       "type": "pick_used",
+       "became": "Max Klare",
+       "value": 656
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Zach Ertz",
+       "type": "player",
+       "position": "TE",
+       "value": 50
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 656,
+     "value_given": 50,
+     "net_value": 606,
+     "grade": "B"
+    },
+    {
+     "manager": "rfrancella97",
+     "received": [
+      {
+       "asset": "Zach Ertz",
+       "type": "player",
+       "position": "TE",
+       "value": 50
+      }
+     ],
+     "gave": [
+      {
+       "asset": "2026 3rd-round pick (originally stehr's), which became Max Klare",
+       "type": "pick_used",
+       "became": "Max Klare",
+       "value": 656
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 50,
+     "value_given": 656,
+     "net_value": -606,
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "season": "2025",
+   "week": 11,
+   "date": "2025-11-17",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "Saquon Barkley",
+       "type": "player",
+       "position": "RB",
+       "value": 2515
+      }
+     ],
+     "gave": [
+      {
+       "asset": "2026 1st-round pick (originally stehr's), which became Omar Cooper Jr.",
+       "type": "pick_used",
+       "became": "Omar Cooper Jr.",
+       "value": 2249
+      },
+      {
+       "asset": "2026 2nd-round pick (originally rfrancella97's), which became Zachariah Branch",
+       "type": "pick_used",
+       "became": "Zachariah Branch",
+       "value": 659
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 2515,
+     "value_given": 2908,
+     "net_value": -393,
+     "grade": "B"
+    },
+    {
+     "manager": "Cwmessi",
+     "received": [
+      {
+       "asset": "2026 1st-round pick (originally stehr's), which became Omar Cooper Jr.",
+       "type": "pick_used",
+       "became": "Omar Cooper Jr.",
+       "value": 2249
+      },
+      {
+       "asset": "2026 2nd-round pick (originally rfrancella97's), which became Zachariah Branch",
+       "type": "pick_used",
+       "became": "Zachariah Branch",
+       "value": 659
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Saquon Barkley",
+       "type": "player",
+       "position": "RB",
+       "value": 2515
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 2908,
+     "value_given": 2515,
+     "net_value": 393,
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 1,
+   "date": "2026-08-27",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "2027 3rd-round pick, projected late (originally JoshWileczek's)",
+       "type": "pick",
+       "value": 1045
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Kirk Cousins",
+       "type": "player",
+       "position": "QB",
+       "value": 1888
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 1045,
+     "value_given": 1888,
+     "net_value": -843,
+     "grade": "C+"
+    },
+    {
+     "manager": "JoshWileczek",
+     "received": [
+      {
+       "asset": "Kirk Cousins",
+       "type": "player",
+       "position": "QB",
+       "value": 1888
+      }
+     ],
+     "gave": [
+      {
+       "asset": "2027 3rd-round pick, projected late (originally JoshWileczek's)",
+       "type": "pick",
+       "value": 1045
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 1888,
+     "value_given": 1045,
+     "net_value": 843,
+     "grade": "A-"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 3,
+   "date": "2026-09-26",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "Stefon Diggs",
+       "type": "player",
+       "position": "WR",
+       "value": 1451
+      },
+      {
+       "asset": "Lamar Jackson",
+       "type": "player",
+       "position": "QB",
+       "value": 4893
+      },
+      {
+       "asset": "Deebo Samuel Sr.",
+       "type": "player",
+       "position": "WR",
+       "value": 1455
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Adonai Mitchell",
+       "type": "player",
+       "position": "WR",
+       "value": 1221
+      },
+      {
+       "asset": "KC Concepcion Jr.",
+       "type": "player",
+       "position": "WR",
+       "value": 2764
+      },
+      {
+       "asset": "2027 1st-round pick, projected late (originally JoshWileczek's)",
+       "type": "pick",
+       "value": 2718
+      },
+      {
+       "asset": "2027 1st-round pick, projected mid (originally stehr's)",
+       "type": "pick",
+       "value": 3473
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 7799,
+     "value_given": 10176,
+     "net_value": -2377,
+     "grade": "C"
+    },
+    {
+     "manager": "Cwmessi",
+     "received": [
+      {
+       "asset": "Adonai Mitchell",
+       "type": "player",
+       "position": "WR",
+       "value": 1221
+      },
+      {
+       "asset": "KC Concepcion Jr.",
+       "type": "player",
+       "position": "WR",
+       "value": 2764
+      },
+      {
+       "asset": "2027 1st-round pick, projected late (originally JoshWileczek's)",
+       "type": "pick",
+       "value": 2718
+      },
+      {
+       "asset": "2027 1st-round pick, projected mid (originally stehr's)",
+       "type": "pick",
+       "value": 3473
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Stefon Diggs",
+       "type": "player",
+       "position": "WR",
+       "value": 1451
+      },
+      {
+       "asset": "Lamar Jackson",
+       "type": "player",
+       "position": "QB",
+       "value": 4893
+      },
+      {
+       "asset": "Deebo Samuel Sr.",
+       "type": "player",
+       "position": "WR",
+       "value": 1455
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 10176,
+     "value_given": 7799,
+     "net_value": 2377,
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 3,
+   "date": "2026-09-25",
+   "sides": [
+    {
+     "manager": "Djax818",
+     "received": [
+      {
+       "asset": "Chris Olave",
+       "type": "player",
+       "position": "WR",
+       "value": 4264
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Rome Odunze",
+       "type": "player",
+       "position": "WR",
+       "value": 3243
+      },
+      {
+       "asset": "2027 1st-round pick, projected late (originally Djax818's)",
+       "type": "pick",
+       "value": 2718
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 4264,
+     "value_given": 5961,
+     "net_value": -1697,
+     "grade": "C"
+    },
+    {
+     "manager": "Cwmessi",
+     "received": [
+      {
+       "asset": "Rome Odunze",
+       "type": "player",
+       "position": "WR",
+       "value": 3243
+      },
+      {
+       "asset": "2027 1st-round pick, projected late (originally Djax818's)",
+       "type": "pick",
+       "value": 2718
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Chris Olave",
+       "type": "player",
+       "position": "WR",
+       "value": 4264
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 5961,
+     "value_given": 4264,
+     "net_value": 1697,
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 3,
+   "date": "2026-09-23",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "Jayden Daniels",
+       "type": "player",
+       "position": "QB",
+       "value": 5083
+      },
+      {
+       "asset": "2027 1st-round pick, projected late (originally JoshWileczek's)",
+       "type": "pick",
+       "value": 2718
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Jaxson Dart",
+       "type": "player",
+       "position": "QB",
+       "value": 3681
+      },
+      {
+       "asset": "Bryce Young",
+       "type": "player",
+       "position": "QB",
+       "value": 3480
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 7801,
+     "value_given": 7161,
+     "net_value": 640,
+     "grade": "B"
+    },
+    {
+     "manager": "JoshWileczek",
+     "received": [
+      {
+       "asset": "Jaxson Dart",
+       "type": "player",
+       "position": "QB",
+       "value": 3681
+      },
+      {
+       "asset": "Bryce Young",
+       "type": "player",
+       "position": "QB",
+       "value": 3480
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Jayden Daniels",
+       "type": "player",
+       "position": "QB",
+       "value": 5083
+      },
+      {
+       "asset": "2027 1st-round pick, projected late (originally JoshWileczek's)",
+       "type": "pick",
+       "value": 2718
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 7161,
+     "value_given": 7801,
+     "net_value": -640,
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 4,
+   "date": "2026-09-30",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "2027 2nd-round pick, projected mid (originally rfrancella97's)",
+       "type": "pick",
+       "value": 1875
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Jacory Croskey-Merritt",
+       "type": "player",
+       "position": "RB",
+       "value": 1618
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 1875,
+     "value_given": 1618,
+     "net_value": 257,
+     "grade": "B"
+    },
+    {
+     "manager": "rfrancella97",
+     "received": [
+      {
+       "asset": "Jacory Croskey-Merritt",
+       "type": "player",
+       "position": "RB",
+       "value": 1618
+      }
+     ],
+     "gave": [
+      {
+       "asset": "2027 2nd-round pick, projected mid (originally rfrancella97's)",
+       "type": "pick",
+       "value": 1875
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 1618,
+     "value_given": 1875,
+     "net_value": -257,
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 8,
+   "date": "2026-10-29",
+   "sides": [
+    {
+     "manager": "kingdemi",
+     "received": [
+      {
+       "asset": "Kenyon Sadiq",
+       "type": "player",
+       "position": "TE",
+       "value": 1903
+      },
+      {
+       "asset": "2027 1st-round pick, projected late (originally cbrech's)",
+       "type": "pick",
+       "value": 2718
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Nico Collins",
+       "type": "player",
+       "position": "WR",
+       "value": 4041
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 4621,
+     "value_given": 4041,
+     "net_value": 580,
+     "grade": "B"
+    },
+    {
+     "manager": "cbrech",
+     "received": [
+      {
+       "asset": "Nico Collins",
+       "type": "player",
+       "position": "WR",
+       "value": 4041
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Kenyon Sadiq",
+       "type": "player",
+       "position": "TE",
+       "value": 1903
+      },
+      {
+       "asset": "2027 1st-round pick, projected late (originally cbrech's)",
+       "type": "pick",
+       "value": 2718
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 4041,
+     "value_given": 4621,
+     "net_value": -580,
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 8,
+   "date": "2026-10-28",
+   "sides": [
+    {
+     "manager": "hogantim97",
+     "received": [
+      {
+       "asset": "Omarion Hampton",
+       "type": "player",
+       "position": "RB",
+       "value": 3513
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Quinshon Judkins",
+       "type": "player",
+       "position": "RB",
+       "value": 2740
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 3513,
+     "value_given": 2740,
+     "net_value": 773,
+     "grade": "A-"
+    },
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "Quinshon Judkins",
+       "type": "player",
+       "position": "RB",
+       "value": 2740
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Omarion Hampton",
+       "type": "player",
+       "position": "RB",
+       "value": 3513
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 2740,
+     "value_given": 3513,
+     "net_value": -773,
+     "grade": "C+"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 11,
+   "date": "2026-11-23",
+   "sides": [
+    {
+     "manager": "Djax818",
+     "received": [
+      {
+       "asset": "Aaron Rodgers",
+       "type": "player",
+       "position": "QB",
+       "value": 455
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Tre Tucker",
+       "type": "player",
+       "position": "WR",
+       "value": 1047
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 455,
+     "value_given": 1047,
+     "net_value": -592,
+     "grade": "B"
+    },
+    {
+     "manager": "rfrancella97",
+     "received": [
+      {
+       "asset": "Tre Tucker",
+       "type": "player",
+       "position": "WR",
+       "value": 1047
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Aaron Rodgers",
+       "type": "player",
+       "position": "QB",
+       "value": 455
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 1047,
+     "value_given": 455,
+     "net_value": 592,
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 11,
+   "date": "2026-11-23",
+   "sides": [
+    {
+     "manager": "kingdemi",
+     "received": [
+      {
+       "asset": "2027 3rd-round pick, projected early (originally Cwmessi's)",
+       "type": "pick",
+       "value": 1341
+      },
+      {
+       "asset": "2027 2nd-round pick, projected late (originally cbrech's)",
+       "type": "pick",
+       "value": 1572
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Tony Pollard",
+       "type": "player",
+       "position": "RB",
+       "value": 2123
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 2913,
+     "value_given": 2123,
+     "net_value": 790,
+     "grade": "A-"
+    },
+    {
+     "manager": "cbrech",
+     "received": [
+      {
+       "asset": "Tony Pollard",
+       "type": "player",
+       "position": "RB",
+       "value": 2123
+      }
+     ],
+     "gave": [
+      {
+       "asset": "2027 3rd-round pick, projected early (originally Cwmessi's)",
+       "type": "pick",
+       "value": 1341
+      },
+      {
+       "asset": "2027 2nd-round pick, projected late (originally cbrech's)",
+       "type": "pick",
+       "value": 1572
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 2123,
+     "value_given": 2913,
+     "net_value": -790,
+     "grade": "C+"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 11,
+   "date": "2026-11-19",
+   "sides": [
+    {
+     "manager": "aaronyuhas",
+     "received": [
+      {
+       "asset": "Kaelon Black",
+       "type": "player",
+       "position": "RB",
+       "value": 1485
+      },
+      {
+       "asset": "Alec Pierce",
+       "type": "player",
+       "position": "WR",
+       "value": 1568
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Davante Adams",
+       "type": "player",
+       "position": "WR",
+       "value": 1828
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 3053,
+     "value_given": 1828,
+     "net_value": 1225,
+     "grade": "A-"
+    },
+    {
+     "manager": "cbrech",
+     "received": [
+      {
+       "asset": "Davante Adams",
+       "type": "player",
+       "position": "WR",
+       "value": 1828
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Kaelon Black",
+       "type": "player",
+       "position": "RB",
+       "value": 1485
+      },
+      {
+       "asset": "Alec Pierce",
+       "type": "player",
+       "position": "WR",
+       "value": 1568
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 1828,
+     "value_given": 3053,
+     "net_value": -1225,
+     "grade": "C+"
+    }
+   ]
+  },
+  {
+   "season": "2026",
+   "week": 11,
+   "date": "2026-11-19",
+   "sides": [
+    {
+     "manager": "stehr",
+     "received": [
+      {
+       "asset": "George Kittle",
+       "type": "player",
+       "position": "TE",
+       "value": 2775
+      }
+     ],
+     "gave": [
+      {
+       "asset": "Mason Taylor",
+       "type": "player",
+       "position": "TE",
+       "value": 818
+      },
+      {
+       "asset": "TreVeyon Henderson",
+       "type": "player",
+       "position": "RB",
+       "value": 1821
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 2775,
+     "value_given": 2639,
+     "net_value": 136,
+     "grade": "B"
+    },
+    {
+     "manager": "aaronyuhas",
+     "received": [
+      {
+       "asset": "Mason Taylor",
+       "type": "player",
+       "position": "TE",
+       "value": 818
+      },
+      {
+       "asset": "TreVeyon Henderson",
+       "type": "player",
+       "position": "RB",
+       "value": 1821
+      }
+     ],
+     "gave": [
+      {
+       "asset": "George Kittle",
+       "type": "player",
+       "position": "TE",
+       "value": 2775
+      }
+     ],
+     "faab_received": 0,
+     "value_received": 2639,
+     "value_given": 2775,
+     "net_value": -136,
+     "grade": "B"
+    }
+   ]
+  }
+ ]
+}
